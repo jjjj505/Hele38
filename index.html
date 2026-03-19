@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>和乐电子2026年三八妇女节活动满意度报告</title>
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700;900&amp;family=Roboto:wght@300;400;500;700;900&amp;display=swap" rel="stylesheet">
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: 'Noto Sans SC', 'Roboto', sans-serif;
+  background: linear-gradient(135deg, #FFE5EC 0%, #FFF0F5 50%, #F3E5F5 100%);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+.poster-container {
+  width: 720px;
+  min-height: 960px;
+  background: linear-gradient(135deg, #FF6B9D 0%, #C44569 100%);
+  border-radius: 20px;
+  box-shadow: 0 20px 60px rgba(196, 69, 105, 0.3);
+  overflow: hidden;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+.decoration-circle {
+  position: absolute;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.1);
+}
+.circle1 {
+  width: 300px;
+  height: 300px;
+  top: -100px;
+  right: -80px;
+}
+.circle2 {
+  width: 200px;
+  height: 200px;
+  bottom: 150px;
+  left: -60px;
+}
+.circle3 {
+  width: 150px;
+  height: 150px;
+  top: 50%;
+  right: -40px;
+}
+.header {
+  padding: 30px 40px 12px;
+  text-align: center;
+  position: relative;
+  z-index: 2;
+}
+.company-name {
+  font-size: 17px;
+  color: rgba(255, 255, 255, 0.9);
+  font-weight: 400;
+  margin-bottom: 6px;
+  letter-spacing: 2px;
+}
+.main-title {
+  font-size: 30px;
+  color: #fff;
+  font-weight: 700;
+  line-height: 1.3;
+  margin-bottom: 4px;
+}
+.subtitle {
+  font-size: 17px;
+  color: rgba(255, 255, 255, 0.95);
+  font-weight: 500;
+  margin-top: 5px;
+}
+.score-section {
+  background: rgba(255, 255, 255, 0.95);
+  margin: 12px 40px;
+  padding: 25px;
+  border-radius: 18px;
+  text-align: center;
+  position: relative;
+  z-index: 2;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+.score-label {
+  font-size: 17px;
+  color: #666;
+  font-weight: 500;
+  margin-bottom: 6px;
+}
+.score-number {
+  font-size: 80px;
+  color: #FF6B9D;
+  font-weight: 900;
+  line-height: 1;
+  margin: 8px 0;
+  font-family: 'Roboto', sans-serif;
+}
+.score-unit {
+  font-size: 32px;
+  color: #C44569;
+  font-weight: 700;
+}
+.survey-info {
+  font-size: 14px;
+  color: #888;
+  margin-top: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+}
+.survey-info .material-icons {
+  font-size: 18px;
+  color: #C44569;
+}
+.feedback-title {
+  font-size: 20px;
+  color: #fff;
+  font-weight: 700;
+  padding: 0 40px;
+  margin: 12px 0 10px;
+  position: relative;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+}
+.feedback-title .material-icons {
+  font-size: 24px;
+  color: #FFE5EC;
+}
+.wordcloud-container {
+  background: rgba(255, 255, 255, 0.95);
+  margin: 0 40px 12px;
+  border-radius: 18px;
+  padding: 20px 18px;
+  position: relative;
+  z-index: 2;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  min-height: 280px;
+  display: flex;
+  flex-wrap: wrap;
+  align-content: center;
+  justify-content: center;
+  gap: 7px;
+}
+.word-item {
+  display: inline-block;
+  padding: 7px 10px;
+  border-radius: 18px;
+  white-space: nowrap;
+  animation: float 3s ease-in-out infinite;
+  transition: transform 0.3s ease;
+}
+.word-item:hover {
+  transform: scale(1.1);
+}
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-5px); }
+}
+.word-item:nth-child(1) {
+  font-size: 18px;
+  font-weight: 700;
+  color: #FF6B9D;
+  background: rgba(255, 107, 157, 0.1);
+  transform: rotate(-2deg);
+}
+.word-item:nth-child(2) {
+  font-size: 22px;
+  font-weight: 700;
+  color: #C44569;
+  background: rgba(196, 69, 105, 0.15);
+  transform: rotate(1deg);
+}
+.word-item:nth-child(3) {
+  font-size: 24px;
+  font-weight: 700;
+  color: #FF8C94;
+  background: rgba(255, 140, 148, 0.12);
+  transform: rotate(-1deg);
+}
+.word-item:nth-child(4) {
+  font-size: 16px;
+  font-weight: 500;
+  color: #FF6B9D;
+  background: rgba(255, 107, 157, 0.1);
+  transform: rotate(2deg);
+}
+.word-item:nth-child(5) {
+  font-size: 15px;
+  font-weight: 500;
+  color: #C44569;
+  background: rgba(196, 69, 105, 0.12);
+  transform: rotate(-3deg);
+}
+.word-item:nth-child(6) {
+  font-size: 18px;
+  font-weight: 600;
+  color: #FF6B9D;
+  background: rgba(255, 107, 157, 0.12);
+  transform: rotate(1deg);
+}
+.word-item:nth-child(7) {
+  font-size: 20px;
+  font-weight: 700;
+  color: #C44569;
+  background: rgba(196, 69, 105, 0.15);
+  transform: rotate(-2deg);
+}
+.word-item:nth-child(8) {
+  font-size: 16px;
+  font-weight: 600;
+  color: #FF8C94;
+  background: rgba(255, 140, 148, 0.12);
+  transform: rotate(2deg);
+}
+.word-item:nth-child(9) {
+  font-size: 15px;
+  font-weight: 500;
+  color: #FF6B9D;
+  background: rgba(255, 107, 157, 0.1);
+  transform: rotate(-1deg);
+}
+.word-item:nth-child(10) {
+  font-size: 22px;
+  font-weight: 700;
+  color: #C44569;
+  background: rgba(196, 69, 105, 0.15);
+  transform: rotate(1deg);
+}
+.word-item:nth-child(11) {
+  font-size: 16px;
+  font-weight: 600;
+  color: #FF6B9D;
+  background: rgba(255, 107, 157, 0.12);
+  transform: rotate(-2deg);
+}
+.word-item:nth-child(12) {
+  font-size: 18px;
+  font-weight: 600;
+  color: #FF8C94;
+  background: rgba(255, 140, 148, 0.1);
+  transform: rotate(2deg);
+}
+.word-item:nth-child(13) {
+  font-size: 20px;
+  font-weight: 700;
+  color: #C44569;
+  background: rgba(196, 69, 105, 0.15);
+  transform: rotate(-1deg);
+}
+.word-item:nth-child(14) {
+  font-size: 15px;
+  font-weight: 500;
+  color: #FF6B9D;
+  background: rgba(255, 107, 157, 0.1);
+  transform: rotate(1deg);
+}
+.suggestions-title {
+  font-size: 20px;
+  color: #fff;
+  font-weight: 700;
+  padding: 0 40px;
+  margin: 8px 0 10px;
+  position: relative;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+}
+.suggestions-title .material-icons {
+  font-size: 24px;
+  color: #FFE5EC;
+}
+.suggestions-container {
+  padding: 0 40px 20px;
+  position: relative;
+  z-index: 2;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+.suggestion-card {
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 14px;
+  padding: 14px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.suggestion-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.12);
+}
+.icon-wrapper {
+  width: 40px;
+  height: 40px;
+  background: linear-gradient(135deg, #FF6B9D 0%, #C44569 100%);
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+.icon-wrapper .material-icons {
+  font-size: 24px;
+  color: #fff;
+}
+.suggestion-content {
+  flex: 1;
+}
+.suggestion-title {
+  font-size: 15px;
+  color: #333;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+.suggestion-desc {
+  font-size: 12px;
+  color: #666;
+  line-height: 1.5;
+}
+.footer {
+  background: rgba(255, 255, 255, 0.15);
+  padding: 15px 40px;
+  text-align: center;
+  position: relative;
+  z-index: 2;
+}
+.footer-text {
+  font-size: 12px;
+  color: rgba(255, 255, 255, 0.9);
+  line-height: 1.6;
+}
+</style>
+</head>
+<body>
+<div class="poster-container">
+<div class="decoration-circle circle1"></div>
+<div class="decoration-circle circle2"></div>
+<div class="decoration-circle circle3"></div>
+<div class="header">
+<div class="company-name">和乐电子</div>
+<div class="main-title">2026年三八妇女节</div>
+<div class="subtitle">活动满意度调研报告</div>
+</div>
+<div class="score-section">
+<div class="score-label">整体满意度评分</div>
+<div class="score-number">95<span class="score-unit">分</span></div>
+<div class="survey-info">
+<i class="material-icons">assignment</i>
+<span>回收有效问卷 58 份</span>
+</div>
+</div>
+<div class="feedback-title">
+<i class="material-icons">favorite</i>
+<span>员工正向评价 💕</span>
+</div>
+<div class="wordcloud-container">
+<div class="word-item">很喜欢这种DIY的活动，策划很好 🎨</div>
+<div class="word-item">非常棒！👍</div>
+<div class="word-item">挺好的！😊</div>
+<div class="word-item">继续多保持仪式感 ✨</div>
+<div class="word-item">玻璃彩绘玩得很开心 🌸</div>
+<div class="word-item">很有参与感 💕</div>
+<div class="word-item">都很满意 😊</div>
+<div class="word-item">下次希望更多DIY活动 🎉</div>
+<div class="word-item">手工活动参与感强！</div>
+<div class="word-item">办成这样，已经很棒了 👍</div>
+<div class="word-item">活动是比较有意义的 💝</div>
+<div class="word-item">开心啊~ 🌟</div>
+<div class="word-item">志伟和乐琳棒棒哒 👏</div>
+<div class="word-item">超赞的巧克力礼盒 🍫</div>
+</div>
+<div class="suggestions-title">
+<i class="material-icons">lightbulb</i>
+<span>改进建议 💡</span>
+</div>
+<div class="suggestions-container">
+<div class="suggestion-card">
+<div class="icon-wrapper">
+<i class="material-icons">local_florist</i>
+</div>
+<div class="suggestion-content">
+<div class="suggestion-title">丰富活动形式</div>
+<div class="suggestion-desc">保留DIY活动，新增插花、美甲等特色活动</div>
+</div>
+</div>
+<div class="suggestion-card">
+<div class="icon-wrapper">
+<i class="material-icons">card_giftcard</i>
+</div>
+<div class="suggestion-content">
+<div class="suggestion-title">优化礼品选择</div>
+<div class="suggestion-desc">兼顾趣味性与实用性，增加实用类选择</div>
+</div>
+</div>
+<div class="suggestion-card">
+<div class="icon-wrapper">
+<i class="material-icons">groups</i>
+</div>
+<div class="suggestion-content">
+<div class="suggestion-title">扩大参与范围</div>
+<div class="suggestion-desc">希望增加更多名额，满足员工参与需求</div>
+</div>
+</div>
+<div class="suggestion-card">
+<div class="icon-wrapper">
+<i class="material-icons">celebration</i>
+</div>
+<div class="suggestion-content">
+<div class="suggestion-title">强化氛围营造</div>
+<div class="suggestion-desc">希望能增加一些办公区域节日氛围布置</div>
+</div>
+</div>
+</div>
+<div class="footer">
+<div class="footer-text">感谢全体员工的积极参与与宝贵反馈<br>我们将持续优化，为大家创造更好的活动体验</div>
+</div>
+</div>
+
+</body></html>
